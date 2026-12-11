@@ -7,25 +7,25 @@
 class PlanetPort < Formula
   desc "Multi-planet ZeroTier client (cli + daemon suite)"
   homepage "https://github.com/planet-port/planet-port-desktop"
-  version "0.9.0"
+  version "0.9.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.0/planet-port-x86_64-apple-darwin.tar.xz"
-      sha256 "92d214609309bf3ab6c8aeb623987f0af9f55a129db388728f8f7e80012b954e"
+      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.2/planet-port-x86_64-apple-darwin.tar.xz"
+      sha256 "3eff9bad75eb9a2b32ec00f61132d2ca17c4cc05d64b459cd462d8ad4a090838"
     else
-      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.0/planet-port-aarch64-apple-darwin.tar.xz"
-      sha256 "01442f589f261779c1f7cf4f11452501b5a006ba0fa9208e0355d3b3923f53d0"
+      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.2/planet-port-aarch64-apple-darwin.tar.xz"
+      sha256 "98857cbb673722e5f7324d3915fd273cdd1536ac3a41447cdadc1527ec438e3c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.0/planet-port-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8e5195dea6b50af3dfc5edf055c7203acc77a418457fd3dff81f5efcd4c730d7"
+      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.2/planet-port-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "633e8524491bc9c89e13a061a25883656c93c1630bf18ad2fd04f69ee122f7de"
     else
-      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.0/planet-port-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a87ddb711770ba5fe8555ddb86762ec09d3f2b3223d489c1438ea113751b36d6"
+      url "https://github.com/planet-port/planet-port-desktop/releases/download/planet-port/v0.9.2/planet-port-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "19d863632afff72dada705c14ef6b731e714118ca1f75a96496485c191a3c0ca"
     end
   end
 
